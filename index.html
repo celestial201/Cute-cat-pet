@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Pet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌸 My Virtual Pet 🌸</h1>
+
+    <!-- Start Button (background image) -->
+    <button id="startBtn" onclick="startGame()">▶️ Play</button>
+
+    <!-- Game Area (hidden at start) -->
+    <div id="gameArea" style="display: none;">
+      <div class="pet">
+        <img id="pet" src="images/cat_playing.gif" alt="Cute Pet">
+      </div>
+      <p id="status">Your pet is waiting...</p>
+      <div class="buttons">
+        <button onclick="feedPet()">🍓 Feed</button>
+        <button onclick="playPet()">🎮 Play</button>
+        <button onclick="sleepPet()">💤 Sleep</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
